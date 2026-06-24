@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MeetMyEmployee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>MeetMyEmployee</h2>
+</header>
+
+<section class="hero">
+  <h1>Build your employee profile</h1>
+  <p>Upload your CV and video intro</p>
+</section>
+
+<section class="form">
+
+  <input id="name" type="text" placeholder="Your name">
+
+  <input id="job" type="text" placeholder="Your profession">
+
+  <input type="file" id="cv">
+
+  <input type="file" id="video">
+
+  <button onclick="createProfile()">Create Profile</button>
+
+</section>
+
+<section id="profiles" class="profiles"></section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
